@@ -21,7 +21,7 @@ feat: added a nice feature
 +-------> Type: chore, docs, feat, fix, refactor, style, or test.
 ```
 
-More Examples:
+### More Examples
 
 ```
 docs: explaining how to code
@@ -43,10 +43,10 @@ test: added unit test
 
 ## Branch Rules
 
-### Format:
+### Format
 Branch rules in this repository follow a specific format to ensure consistency and clarity in the development process. The naming convention for branches is crucial for easy identification of their purpose. Use prefixes such as "feature/" or "bugfix/" to provide a clear context for each branch.
 
-### Example:
+### Example
 ```
 feature/add-new-feature
 ^-------^ ^------------^
@@ -56,10 +56,10 @@ feature/add-new-feature
 +----------> Prefix: feature/, indicating the type of branch.
 ```
 
-### Protection Rules:
+### Protection Rules
 To maintain code quality and prevent accidental errors, protection rules are applied to main branches. These rules enforce a pull request workflow, requiring code reviews before merging changes into the main codebase. An example configuration may include requiring approval from at least two team members, ensuring all tests pass, and prohibiting direct pushes to protected branches.
 
-### Branch Protection Rule:
+### Branch Protection Rule
 ```
 - Require at least 2 approving reviews for pull requests.
 - Disallow direct pushes to main branches.
