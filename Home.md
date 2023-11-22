@@ -1,10 +1,5 @@
 # Welcome to the Biblio App wiki!
 
-Content table:
-* Conventional commits
-* Branch Rules
-* Naming rules
-
 ## Conventional commits
 Format: `<type>(<scope>): <subject>`
 
