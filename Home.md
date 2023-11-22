@@ -68,7 +68,7 @@ To maintain code quality and prevent accidental errors, protection rules are app
 
 ## Naming rules
 
-### Functions:
+### Functions
 - Use descriptive names
 - Choose names that clearly convey the purpose of the function.
 - Use camelCase
@@ -78,7 +78,7 @@ function calculateTotal() {...}
 function getUserData() {..}
 ```
 
-### Files:
+### Files
 - Use meaningful names
 - Avoid generic names like temp.txt or newfile.js.
 - Use lowercase
