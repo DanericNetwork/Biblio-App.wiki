@@ -10,7 +10,7 @@ Format: `<type>(<scope>): <subject>`
 
 `<scope>` is optional
 
-## Example
+### Example
 
 ```
 feat: added a nice feature
@@ -31,7 +31,7 @@ refactor: a change in existing code
 style: convert tabs to spaces
 test: added unit test
 ```
-## Types of Commits
+### Types of Commits
 - `feat`: (used when a commit adds a new feature to your application or library)
 - `fix`: (used when a commit represents a bug fix for your application)
 - `docs`: (changes to the documentation)
@@ -41,3 +41,27 @@ test: added unit test
 - `chore`: (updating grunt tasks etc; no production code change)
 - `cleanup`: (removing unused files, folders or code)
 
+## Branch Rules
+
+### Format:
+Branch rules in this repository follow a specific format to ensure consistency and clarity in the development process. The naming convention for branches is crucial for easy identification of their purpose. Use prefixes such as "feature/" or "bugfix/" to provide a clear context for each branch.
+
+### Example:
+```
+feature/add-new-feature
+^-------^ ^------------^
+|         |
+|         +-> Concise and descriptive summary.
+|
++----------> Prefix: feature/, indicating the type of branch.
+```
+
+### Protection Rules:
+To maintain code quality and prevent accidental errors, protection rules are applied to main branches. These rules enforce a pull request workflow, requiring code reviews before merging changes into the main codebase. An example configuration may include requiring approval from at least two team members, ensuring all tests pass, and prohibiting direct pushes to protected branches.
+
+### Branch Protection Rule:
+```
+- Require at least 2 approving reviews for pull requests.
+- Disallow direct pushes to main branches.
+- Require passing status checks before merging.
+```
