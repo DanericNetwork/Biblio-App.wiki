@@ -65,3 +65,21 @@ To maintain code quality and prevent accidental errors, protection rules are app
 - Disallow direct pushes to main branches.
 - Require passing status checks before merging.
 ```
+
+## Naming rules
+
+### Functions:
+- Use descriptive names
+- Choose names that clearly convey the purpose of the function.
+- Use camelCase
+- Avoid generic names like `foo()` or `bar()`.
+```
+function calculateTotal() {...}
+function getUserData() {..}
+```
+
+### Files:
+- Use meaningful names
+- Avoid generic names like temp.txt or newfile.js.
+- Use lowercase
+- use kebab-case
