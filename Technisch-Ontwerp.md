@@ -45,7 +45,7 @@ Zie [ERD V1.1](https://github.com/DanericNetwork/Biblio-App/blob/dev/docs/ERD_V-
 Voor de user slaan we niet gek veel data op. Alleen de NAW gegevens want meer data hebben wij ook niet nodig van de klant.
 ### Library Pass
 De library pass word gekoppeld aan een user. Hierin staat de barcode waarmee de gebruiker zichzelf kan indentificeren bij de terminal. Ook staat er een active boolean die word omgezet d.m.v. handmatig door de medewerker of via automatische jobs mocht bijv de gebruiker een boete niet betaald hebben voor een bepaalde tijd.
-### items
+### Items
 Items heeft heel veel tables. Deze vat ik dus ook samen onder een kopje. 
 
 Items hebben we geprobeerd zo generiek mogelijk te maken. Dit om te voorkomen dat we een table moeten aanmaken voor boeken, films, dvd's etc etc. De basis van een item bestaat uit,
@@ -62,9 +62,9 @@ Verleningen zijn een collectie van alle verleende items. Elke item heeft 1 verle
 Reseveringen om items te reserveren. Waneer er een actieve reservering bestaat wat gelinkt is aan een item dan kan dat item niet meer geleend worden en word de klant gevraagd om het boek in een reseverings gleuf te stoppen.
 
 ### Boetes
-Boetes zijn zoals de naam het zegt. Boetes. In onze datbase is een boete een simpele record die een boete vastlegd en koppeld aan een verlening. De verlening koppeld de boete dan weer aan een user. In de boete record staat niet hoeveel er betaald is. Maar wel hoeveel er betaald moet worden.
+Boetes zijn zoals de naam het zegt. Boetes. In onze database is een boete een simpele record die een boete vastlegd en koppeld aan een verlening. De verlening koppelt de boete dan weer aan een user. In de boete record staat niet hoeveel er betaald is. Maar wel hoeveel er betaald moet worden.
 
-### Betaling transacteis
+### Betaling transacties
 Transacties zijn betalingen die zijn voldaan door een gebruiker. Alle transacties samen vormt het aantal wat betaald is aan een boete. Zo kan je 2 transacties hebben waarvan 1 1,50 is betaald en de ander 34,50 euro wat samen 36,00 maakt.
 
 ## Code stijl
@@ -92,7 +92,7 @@ functie haalGebruikersgegevensOp()
 // Goed
 ## Goed
 
-//Fout
+// Fout
 ##Fout
 ```
 - Geen onzin commentaar.
@@ -116,7 +116,7 @@ if ($category === Category::Book) {
   ...
 } else if (...)
 
-//goed
+// goed
 $category = $item->item_category;
 
 switch($category) {
