@@ -44,7 +44,7 @@ Zie [ERD V1.1](https://github.com/DanericNetwork/Biblio-App/blob/dev/docs/ERD_V-
 ### User
 Voor de user slaan we niet gek veel data op. Alleen de NAW gegevens want meer data hebben wij ook niet nodig van de klant.
 ### Library Pass
-De library pass word gekoppeld aan een user. Hierin staat de barcode waarmee de gebruiker zichzelf kan indentificeren bij de terminal. Ook staat er een active boolean die word omgezet d.m.v. handmatig door de medewerker of via automatische jobs mocht bijv de gebruiker een boete niet betaald hebben voor een bepaalde tijd.
+De library pass word gekoppeld aan een user. Hierin staat de barcode waarmee de gebruiker zichzelf kan indentificeren bij de terminal. Ook is er een actieve boolean die wordt bijgewerkt, ofwel handmatig door de medewerker, ofwel via automatische taken, bijvoorbeeld als de gebruiker een boete niet binnen een bepaalde tijd heeft betaald.
 ### Items
 Items heeft heel veel tables. Deze vat ik dus ook samen onder een kopje. 
 
@@ -75,9 +75,9 @@ Transacties zijn betalingen die zijn voldaan door een gebruiker. Alle transactie
 - Vermijd generieke namen zoals `foo()` of `bar()`.
 - Gebruik de `{}` pas op de lijn onder de functie naam.
 ```
-functie berekenTotaal()
+functie calculateTotal()
 {...}
-functie haalGebruikersgegevensOp()
+functie GetUserData()
 {...}
 ````
 ### Bestanden
