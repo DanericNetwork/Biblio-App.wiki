@@ -67,5 +67,5 @@ Functionaliteiten:
 
 Design Systeem
 
-zie figma voor alle disigns.
+Zie docs design file voor de Wireframes.
 
