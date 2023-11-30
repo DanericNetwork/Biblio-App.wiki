@@ -65,7 +65,8 @@ Functionaliteiten:
 
 
 
-Design Systeem
+Design Systeem: 
+
 Voor de foto's zie Docs/Designs/
 
 Design 1:
