@@ -67,7 +67,7 @@ Functionaliteiten:
 
 Design Systeem: 
 
-Voor de foto's zie Docs/Designs/
+Voor de foto's zie [Docs/Designs/](https://github.com/DanericNetwork/Biblio-App/tree/master/docs/Designs)
 
 Design 1:
 Bij deze frame kan de klant inloggen door hun pas te laten scannen.
