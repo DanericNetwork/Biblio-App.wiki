@@ -66,6 +66,41 @@ Functionaliteiten:
 
 
 Design Systeem
+Voor de foto's zie Docs/Designs/
 
-Zie docs design file voor de Wireframes.
+Design 1:
+Bij deze frame kan de klant inloggen door hun pas te laten scannen.
+
+Design 2: 
+Bij deze frame kan de klant hun pas laten scannen zodat ze een boek kunnen reserveren.
+
+Design 3: 
+Bij deze frame kan je zien dat het gelukt is met het scannen van je pas.
+
+Design 4: 
+Bij deze frame kan je zien dat het scannen van je pas niet gelukt is en dat je het nogmaals kan proberen.
+
+Design 5:
+Bij deze frame staat een boete op een lening. Scan je pas voor meer informatie.
+
+Design 6:
+Na het scannen van je pas kan je hier zien welke boeken je allemaal in je bezit zit.
+
+Design 7:
+Bij deze frame kan je zien wat je totaal aantal boeken die je in het verleden hebt geleend.
+
+Design 8:
+Bij deze frame kan je zien hoeveel boetes je hebt en welke je wel en niet betaald hebt.
+
+Design 9:
+Bij deze frame kan je zien welke boeken je hebt gereserveerd hebt die je niet direct kon lenen.
+
+Design 10:
+Bij deze frame kan je informatie lezen over het boek. En hoe andere het boek hebben ervaren.
+
+Design 11:
+Bij deze frame kan je elke boek van een bepaalde schrijver vinden.
+
+Design 12:
+Bij deze frame kan je het boek reserveren.
 
