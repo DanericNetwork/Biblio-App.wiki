@@ -1,107 +1,30 @@
-Versie beheer:
-Windows: 10
-Vue js: v3.3.9
-Laravel: v10
+# Functioneel Ontwerp
+## Doel van de applicatie
 
+Het doel van de applicatie is dat mensen gemakkelijk naar de bieb kunnen gaan om (e)boeken, cd's, dvd's of speelgoed te lenen.
+Hierbij moet de applicatie klantvriendelijk zijn en makkelijk te gebruiken. De bezoeker moet ook kunnen 
+betalen als hij/zij een boete heeft gekregen, als hij/zij een item te laat heeft ingeleverd.
 
-Doel van de applicatie:
+## Use-case diagram
 
-Het doel van de applicatie is dat mensen gemakkelijk naar de bieb gaan om hun boeken te lenen.
-Hierbij moet het klant vriendelijk zijn en makkelijk te gebruiken. De bezoeker moet natuurlijk ook kunnen 
-betalen als je een boete hebt gekregen als je de boek te laat hebt ingeleverd.
+zie [use case diagram V1.0](https://github.com/DanericNetwork/Biblio-App/blob/dev/docs/usecase_diagram_V-1_0.svg)
 
+## Design systeem
 
-Use-case diagram:
+zie design [0-0](example.com)<br/>
+Wanneer je de website opstart krijg je de keuze om naar de terminal (publieke kant) of het mederwerkersportaal te gaan.
 
-![](https://github.com/DanericNetwork/Biblio-App/blob/dev/docs/usecase_diagram_V-1_0.svg)
+zie design [1-0](example.com)<br/>
+Hier kan de klant een item scannen om terug te brengen of een pas om te starten met lenen.<br/>
+(Er zijn meerdere varianten met alerts. zie design [1-1](example.com), [1-2](example.com) en [1-3](example.com))
 
-Functionaliteiten:
+zie design [2-0](example.com)<br/>
+Hier kan de klant items zoeken, een item scannen om te lenen en zijn/haar leningen, geschiedenis van items, boetes en reserveringen bekijken.<br/>
+(Er zijn meerdere varianten met andere tabs. zie design [2-1](example.com), [2-2](example.com), [2-3](example.com))
 
-1. Als developer wil een class diagram hebben zodat mijn mede developers erbij kunnen
+zie design [3-0](example.com)<br/>
+Wanneer een klant op een item klikt krijgt hij/zij dit scherm te zien met informatie over het item.<br/>
+(Er zijn meerdere varianten met een knop voor reserveren, zie design [3-1](example.com))
 
-   Developer heeft overzicht van de classes.
-
-   Developer weet wat voor classes gemaakt moeten worden.
-
-
-2. Als developer wil ik een functioneel ontwerp hebben zodat mijn mededevelopers erbij kunnen
-
-   Developer kan makkelijk vinden hoe de applicatie moet werken
-
-
-3. Als developer wil ik een technisch ontwerp zodat we een goed overzicht hebben over alle aspecten van het project
-
-   Developer kan hier de ERD vinden
-
-   Developer kan vinden hoe functies zouden moeten werken.
-
-
-4. Als developer wil ik een database hebben zodat ik data kan opslaan
- 
-   Developer kan data opslaan.
-
-   Developer kan data ophalen.
-
-   Developer kan data bewerken.
-
-
-5. Als developer wil ik een testing omgeving bij newdeveloper zodat ik features kan testen voordat het live komt te staan
-
-   Developer kan testen over zijn fucntie werkt.
-
-   Developer kan testen of de functie in het geheel werkt.
-
-
-6. Als developer wil ik een wireframe hebben zodat het duidelijk hoe het uiteindelijke design er ongeveer uit gaat zien
-
-   Developer weet hoe de programma eruit komt te zien.
-
-   Developer weet hoe die de view moet maken.
-
-
-7. Als gebruiker wil een domein hebben zodat ik op de website kom
-
-   Developer kan de website betreden.
-
-
-
-Design Systeem: 
-
-Voor de foto's zie [Docs/Designs/](https://github.com/DanericNetwork/Biblio-App/tree/master/docs/Designs)
-
-Design 1:
-Bij deze frame kan de klant inloggen door hun pas te laten scannen.
-
-Design 2: 
-Bij deze frame kan de klant hun pas laten scannen zodat ze een boek kunnen reserveren.
-
-Design 3: 
-Bij deze frame kan je zien dat het gelukt is met het scannen van je pas.
-
-Design 4: 
-Bij deze frame kan je zien dat het scannen van je pas niet gelukt is en dat je het nogmaals kan proberen.
-
-Design 5:
-Bij deze frame staat een boete op een lening. Scan je pas voor meer informatie.
-
-Design 6:
-Na het scannen van je pas kan je hier zien welke boeken je allemaal in je bezit zit.
-
-Design 7:
-Bij deze frame kan je zien wat je totaal aantal boeken die je in het verleden hebt geleend.
-
-Design 8:
-Bij deze frame kan je zien hoeveel boetes je hebt en welke je wel en niet betaald hebt.
-
-Design 9:
-Bij deze frame kan je zien welke boeken je hebt gereserveerd hebt die je niet direct kon lenen.
-
-Design 10:
-Bij deze frame kan je informatie lezen over het boek. En hoe andere het boek hebben ervaren.
-
-Design 11:
-Bij deze frame kan je elke boek van een bepaalde schrijver vinden.
-
-Design 12:
-Bij deze frame kan je het boek reserveren.
-
+zie design [4-0](example.com)<br/>
+Wanneer een klant een item opzoekt krijgt hij/zij een scherm met de bijhorende zoekactie en resultaten.
